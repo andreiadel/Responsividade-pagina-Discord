@@ -1,0 +1,12 @@
+header {
+    background-color: rgb(126, 183, 208);
+    padding: 20px;
+    text-align: center;
+    border: none;
+}
+
+section  h2{
+    padding: 20px;
+    text-align: center;
+    color: rgb(126, 183, 208);
+}
